@@ -1,4 +1,4 @@
-# Ignition Gazebo Custom PNG Maps
+# Ignition Gazebo PNG Maps
 
 This repository contains custom line-following tracks and maps designed for testing robots in Ignition Gazebo.
 
